@@ -44,6 +44,11 @@ alert("Mobile must be 10 digits");
 return;
 }
 
+if(form.salary<=0){
+    alert("salary must be greater than 0");
+    return;
+}
+
 
 if(editEmployee){
 
